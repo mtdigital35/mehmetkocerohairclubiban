@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEHMET KOÇERO HAIR CLUB - Ödeme ve IBAN Bilgileri | Dilek Nigit</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel, Montserrat, Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=JetBrains+Mono:wght@500;600;700&family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        brand: ['Montserrat', 'sans-serif'],
+                        sign: ['Cinzel', 'Montserrat', 'serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        studioObsidian: '#070708',
+                        studioCharcoal: '#121316',
+                        studioGraphite: '#1B1D22',
+                        silverWhite: '#F2F4F7',
+                        silverChrome: '#C8CDD5',
+                        silverMuted: '#8E95A0',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Mat siyah, antrasit ve metalik gümüş yansımalı stüdyo arka planı */
+        body {
+            background-color: #070708;
+            background-image: 
+                radial-gradient(circle at 50% 10%, rgba(242, 244, 247, 0.12) 0%, rgba(200, 205, 213, 0.04) 38%, transparent 66%),
+                radial-gradient(circle at 14% 86%, rgba(200, 205, 213, 0.06) 0%, transparent 45%),
+                radial-gradient(circle at 86% 84%, rgba(242, 244, 247, 0.05) 0%, transparent 45%),
+                linear-gradient(170deg, #0E0F12 0%, #070708 55%, #040405 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Monokrom Antrasit Buzlu Cam (Glassmorphism) Kart */
+        .studio-card {
+            background: rgba(18, 19, 22, 0.88);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(200, 205, 213, 0.24);
+            box-shadow: 
+                0 28px 65px rgba(0, 0, 0, 0.92),
+                0 0 36px rgba(242, 244, 247, 0.06),
+                inset 0 1px 0 rgba(255, 255, 255, 0.14);
+        }
+
+        /* Kopyalanabilir Bilgi Kutucukları */
+        .copy-box {
+            background: rgba(10, 11, 13, 0.86);
+            border: 1.5px solid rgba(200, 205, 213, 0.18);
+            transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .copy-box:hover {
+            background: rgba(27, 29, 34, 0.98);
+            border-color: rgba(242, 244, 247, 0.72);
+            box-shadow: 0 0 24px rgba(242, 244, 247, 0.12);
+            transform: translateY(-1.5px);
+        }
+
+        .copy-box:active {
+            transform: scale(0.985);
+        }
+
+        /* Alıcı İsim Vurgu Kutusu */
+        .recipient-box {
+            background: linear-gradient(135deg, rgba(242, 244, 247, 0.09) 0%, rgba(14, 15, 18, 0.95) 100%);
+            border: 1.5px solid rgba(200, 205, 213, 0.34);
+        }
+
+        /* Kopyalama Anındaki Aktif Gümüş-Beyaz Parlama Durumu */
+        .copy-box.copied-active {
+            border-color: #F2F4F7;
+            background: rgba(242, 244, 247, 0.14);
+            box-shadow: 0 0 28px rgba(242, 244, 247, 0.24);
+        }
+
+        /* İnce Gümüş-Krom Üst Şerit */
+        .chrome-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #C8CDD5, #FFFFFF, #C8CDD5, transparent);
+        }
+    </style>
+</head>
+<body class="text-[#F2F4F7] flex flex-col items-center justify-center p-4 sm:p-7 antialiased selection:bg-[#F2F4F7] selection:text-[#070708] relative">
+
+    <!-- Arka Plan İnce Geometrik Stüdyo Izgarası -->
+    <svg class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-25" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <pattern id="hair-studio-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+                <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(200, 205, 213, 0.07)" stroke-width="1"/>
+                <path d="M 32 24 L 40 32 L 32 40 L 24 32 Z" fill="none" stroke="rgba(242, 244, 247, 0.09)" stroke-width="0.8"/>
+            </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#hair-studio-grid)"/>
+    </svg>
+
+    <!-- Üst Merkez Ambient Gümüş Işık -->
+    <div class="fixed -top-24 left-1/2 -translate-x-1/2 w-[500px] h-[270px] rounded-full bg-white/[0.07] blur-3xl pointer-events-none z-0"></div>
+
+    <!-- Ana İçerik Kapsayıcısı -->
+    <div class="relative z-10 w-full max-w-lg flex flex-col items-center">
+
+        <!-- Üst Merkez: MEHMET KOÇERO HAIR CLUB Dairesel Gömülü SVG Logo -->
+        <header class="mb-5 sm:mb-7 flex flex-col items-center select-none">
+            <div class="relative rounded-full p-1 bg-gradient-to-b from-white/45 via-[#C8CDD5]/25 to-black shadow-[0_22px_55px_rgba(0,0,0,0.92),0_0_32px_rgba(242,244,247,0.12)]">
+                <svg class="w-48 h-48 sm:w-56 sm:h-56 rounded-full block" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MEHMET KOÇERO HAIR CLUB Logo">
+                    <defs>
+                        <!-- Metalik Gümüş-Beyaz Gradyan -->
+                        <linearGradient id="silverSignGrad" x1="65" y1="35" x2="295" y2="325" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFFFFF"/>
+                            <stop offset="48%" stop-color="#E2E5EA"/>
+                            <stop offset="100%" stop-color="#B9C0CA"/>
+                        </linearGradient>
+
+                        <!-- Mat Siyah Tabela Zemin Gradyanı -->
+                        <radialGradient id="signBlackDisc" cx="46%" cy="38%" r="64%">
+                            <stop offset="0%" stop-color="#1A1B1E"/>
+                            <stop offset="65%" stop-color="#0E0F11"/>
+                            <stop offset="100%" stop-color="#070708"/>
+                        </radialGradient>
+                    </defs>
+
+                    <!-- Dış Dairesel Tabela Gövdesi -->
+                    <circle cx="180" cy="180" r="176" fill="url(#signBlackDisc)" stroke="#2A2D34" stroke-width="2.5"/>
+
+                    <!-- İç Gümüş-Beyaz Çember Çerçeve (Tabeladaki İnce Halka) -->
+                    <circle cx="180" cy="180" r="161" fill="none" stroke="url(#silverSignGrad)" stroke-width="5.5"/>
+
+                    <!-- Üst Merkez: Geometrik Taç / 'M' Monogram Amblemi -->
+                    <g id="kocero-m-crown" transform="translate(0, 4)">
+                        <!-- Dış Keskin 'M' Şerit Gövdesi -->
+                        <path d="M 136 52 
+                                 L 180 78 
+                                 L 224 52 
+                                 L 224 114 
+                                 L 180 139 
+                                 L 136 114 
+                                 Z 
+                                 M 149 74 
+                                 L 149 106 
+                                 L 180 124 
+                                 L 211 106 
+                                 L 211 74 
+                                 L 180 92 
+                                 Z" 
+                              fill="url(#silverSignGrad)" fill-rule="evenodd"/>
+
+                        <!-- İç Küçük V-Kalkan Detayı -->
+                        <path d="M 157 92 L 180 105 L 203 92 L 203 102 L 180 115 L 157 102 Z" fill="url(#silverSignGrad)"/>
+                    </g>
+
+                    <!-- Orta Ana Başlık: MEHMET KOÇERO (Tabeladaki Karakteristik Stilize Serif/Display Harfler) -->
+                    <text x="180" y="196" text-anchor="middle" font-family="'Cinzel', 'Montserrat', sans-serif" font-weight="800" font-size="29.5" letter-spacing="0.4" fill="url(#silverSignGrad)" transform="scale(0.92, 1.18)" transform-origin="180 196">
+                        MEHMET KOÇERO
+                    </text>
+
+                    <!-- Alt Başlık: HAİR CLUB -->
+                    <text x="180" y="242" text-anchor="middle" font-family="'Cinzel', 'Montserrat', sans-serif" font-weight="700" font-size="22.5" letter-spacing="1.8" fill="url(#silverSignGrad)" transform="scale(0.96, 1.08)" transform-origin="180 242">
+                        HAİR CLUB
+                    </text>
+                </svg>
+            </div>
+        </header>
+
+        <!-- Monokrom Siyah & Gümüş Ödeme ve IBAN Kartı -->
+        <main class="w-full studio-card rounded-3xl p-4 sm:p-6">
+            
+            <!-- Üst Gümüş-Krom Şerit -->
+            <div class="chrome-divider w-3/4 mx-auto mb-4 rounded-full opacity-80"></div>
+
+            <!-- Üst Bilgilendirme Satırı -->
+            <div class="flex items-center justify-between mb-4 px-0.5">
+                <span class="font-brand text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-[#E2E5EA] flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#F2F4F7] animate-pulse shadow-[0_0_10px_rgba(255,255,255,0.8)]"></span>
+                    Ödeme ve IBAN Bilgileri
+                </span>
+                <span class="text-[11px] font-medium text-[#8E95A0]">Dokunarak kopyalayın</span>
+            </div>
+
+            <!-- Alt Alta Tek Dokunuşla Kopyalanabilir Kartlar -->
+            <div class="flex flex-col gap-3">
+                
+                <!-- 1. KART: ALICI AD SOYAD (DİLEK NİGİT) -->
+                <button 
+                    type="button"
+                    id="btn-recipient"
+                    onclick="handleCopy('DİLEK NİGİT', 'Alıcı adı (Dilek Nigit) kopyalandı', 'btn-recipient', 'badge-recipient', 'label-recipient')"
+                    class="copy-box recipient-box group w-full text-left rounded-2xl p-4 sm:p-4.5 flex items-center justify-between gap-3 cursor-pointer focus:outline-none focus:ring-2 focus:ring-white/60"
+                    aria-label="Alıcı Ad Soyad Dilek Nigit Bilgisini Kopyala"
+                >
+                    <div class="min-w-0 flex-1">
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="font-brand text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#C8CDD5]">
+                                ALICI AD SOYAD
+                            </span>
+                            <span id="badge-recipient" class="hidden text-[11px] font-bold text-[#070708] bg-[#F2F4F7] px-2.5 py-0.5 rounded-full shadow-sm">
+                                Kopyalandı ✓
+                            </span>
+                        </div>
+                        <span class="block font-brand text-base sm:text-[18px] font-extrabold text-white tracking-wide group-hover:text-zinc-100 transition-colors">
+                            DİLEK NİGİT
+                        </span>
+                    </div>
+
+                    <!-- Sağ Kopyala Butonu -->
+                    <span class="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-brand font-bold bg-white/10 border border-white/25 text-[#F2F4F7] group-hover:bg-[#F2F4F7] group-hover:text-[#070708] transition-all">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+                            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                        </svg>
+                        <span id="label-recipient">Kopyala</span>
+                    </span>
+                </button>
+
+                <!-- 2. KART: GARANTİ BBVA • IBAN -->
+                <button 
+                    type="button"
+                    id="btn-iban"
+                    onclick="handleCopy('TR430006200153100006661333', 'Garanti BBVA IBAN kopyalandı', 'btn-iban', 'badge-iban', 'label-iban')"
+                    class="copy-box group w-full text-left rounded-2xl p-4 sm:p-4.5 flex items-center justify-between gap-3 cursor-pointer focus:outline-none focus:ring-2 focus:ring-white/60"
+                    aria-label="Garanti BBVA IBAN Numarasını Kopyala"
+                >
+                    <div class="min-w-0 flex-1">
+                        <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-[10.5px] font-brand font-extrabold uppercase tracking-wider bg-[#F2F4F7] text-[#070708]">
+                                GARANTİ BBVA • IBAN
+                            </span>
+                            <span id="badge-iban" class="hidden text-[11px] font-bold text-[#070708] bg-[#F2F4F7] px-2.5 py-0.5 rounded-full shadow-sm">
+                                Kopyalandı ✓
+                            </span>
+                        </div>
+                        <span class="block font-mono text-[13.5px] sm:text-[15.5px] font-bold text-white tracking-tight break-all group-hover:text-zinc-100 transition-colors">
+                            TR43 0006 2001 5310 0006 6613 33
+                        </span>
+                    </div>
+
+                    <!-- Sağ Kopyala Butonu -->
+                    <span class="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-brand font-bold bg-[#18191D] border border-[#C8CDD5]/30 text-[#E2E5EA] group-hover:bg-[#F2F4F7] group-hover:text-[#070708] group-hover:border-[#F2F4F7] transition-all">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+                            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                        </svg>
+                        <span id="label-iban">Kopyala</span>
+                    </span>
+                </button>
+
+            </div>
+
+            <!-- Alt Bilgilendirme Satırı -->
+            <div class="mt-5 pt-3.5 border-t border-white/10 text-center">
+                <p class="text-[11px] text-[#8E95A0]">
+                    IBAN numarasına dokunduğunuzda banka uygulamaları için <strong class="font-semibold text-[#E2E5EA]">boşluksuz</strong> kopyalanır.
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Alt Kısım Gümüş-Siyah Toast Bildirimi -->
+    <div 
+        id="toast" 
+        role="status" 
+        aria-live="polite"
+        class="fixed bottom-5 left-1/2 -translate-x-1/2 translate-y-6 opacity-0 pointer-events-none transition-all duration-300 ease-out z-50 bg-[#121316]/95 backdrop-blur-md text-white text-sm font-semibold px-5 py-3 rounded-full border border-[#F2F4F7]/75 shadow-[0_14px_34px_rgba(0,0,0,0.92),0_0_24px_rgba(242,244,247,0.2)] flex items-center gap-2.5 whitespace-nowrap"
+    >
+        <span class="w-5 h-5 rounded-full bg-[#F2F4F7] flex items-center justify-center text-[#070708] shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+            </svg>
+        </span>
+        <span id="toast-message" class="tracking-wide">Kopyalandı</span>
+    </div>
+
+    <script>
+        let toastTimer = null;
+        const cardTimers = {};
+
+        /**
+         * Tıklanan bilgiyi panoya kopyalar ve kart içi rozet + alt toast bildirimini tetikler.
+         */
+        function handleCopy(textToCopy, toastText, boxId, badgeId, labelId) {
+            copyToClipboard(textToCopy);
+            triggerCardFeedback(boxId, badgeId, labelId);
+            showMonochromeToast(toastText);
+        }
+
+        /**
+         * Mobil, masaüstü ve WebView/iFrame ortamlarında sorunsuz çalışan pano kopyalama
+         */
+        function copyToClipboard(text) {
+            try {
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                textArea.style.position = 'fixed';
+                textArea.style.left = '-9999px';
+                textArea.style.top = '0';
+                document.body.appendChild(textArea);
+                
+                textArea.focus();
+                textArea.select();
+                textArea.setSelectionRange(0, 99999);
+                
+                const copied = document.execCommand('copy');
+                document.body.removeChild(textArea);
+
+                if (!copied && navigator.clipboard) {
+                    navigator.clipboard.writeText(text);
+                }
+            } catch (err) {
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(text).catch(e => console.error('Kopyalama hatası:', e));
+                }
+            }
+        }
+
+        /**
+         * Tıklanan kartın içinde 'Kopyalandı ✓' rozetini gösterir
+         */
+        function triggerCardFeedback(boxId, badgeId, labelId) {
+            const box = document.getElementById(boxId);
+            const badge = document.getElementById(badgeId);
+            const label = document.getElementById(labelId);
+            if (!box || !badge) return;
+
+            box.classList.add('copied-active');
+            badge.classList.remove('hidden');
+            if (label) label.textContent = 'Kopyalandı ✓';
+
+            if (cardTimers[boxId]) {
+                clearTimeout(cardTimers[boxId]);
+            }
+
+            cardTimers[boxId] = setTimeout(() => {
+                box.classList.remove('copied-active');
+                badge.classList.add('hidden');
+                if (label) label.textContent = 'Kopyala';
+            }, 1900);
+        }
+
+        /**
+         * Alt kısımda monokrom bildirim çubuğunu gösterir
+         */
+        function showMonochromeToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-message');
+            if (!toast || !toastMsg) return;
+
+            toastMsg.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-6');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            if (toastTimer) {
+                clearTimeout(toastTimer);
+            }
+
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-6');
+            }, 2200);
+        }
+    </script>
+</body>
+</html>
